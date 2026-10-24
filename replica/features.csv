@@ -1,0 +1,30 @@
+feature,area,priority,original,clone,notes
+Home feed with personalized time greeting,home,must,yes,yes,Good morning/afternoon/evening based on user time
+Hero quick-access 6-grid cards,home,must,yes,yes,Grid of recent playlists with hover play button
+Recently played and Made For You shelf rows,home,must,yes,yes,Horizontal card carousels with hover lift
+Persistent bottom playback bar,player,must,yes,yes,Track info controls and volume
+Audio play and pause state toggle,player,must,yes,yes,Smooth play pause transition
+Track scrubber seek bar with live time display,player,must,yes,yes,Accurate mm:ss formatting and seekable progress
+Previous and next track controls,player,must,yes,yes,Sequential playlist navigation
+Shuffle mode toggle,player,must,yes,yes,Randomized queue shuffling
+Repeat mode toggle (off all one),player,must,yes,yes,Three-state repeat cycling
+Volume control slider with mute toggle,player,must,yes,yes,Interactive volume adjustment and mute restore
+Search input with instant filtering,search,must,yes,yes,Filters songs artists and playlists in real-time
+Browse categories with colorful angled tiles,search,must,yes,yes,Pop Rock Hip-Hop Chill Electronic Focus Jazz
+Playlist detail view with tracklist table,playlist,must,yes,yes,Table with index title album duration and hover play
+Dynamic gradient background matching playlist cover,playlist,must,yes,yes,Extracted dominant color header gradient
+Artist page with verified badge and top tracks,artist,must,yes,yes,Popular tracks list with play count and albums
+Like and favorite songs toggle,library,must,yes,yes,Heart icon toggle saving to Liked Songs
+Your Library sidebar with collapsible state,library,must,yes,yes,Resizable and collapsible library panel
+Library filter tags (Playlists Artists Albums),library,must,yes,yes,Filter library items by category
+Synchronized karaoke lyrics display,lyrics,should,yes,yes,Real-time verse highlight and click-to-seek
+Upcoming Queue drawer panel,queue,should,yes,yes,View now playing and upcoming songs
+Create custom user playlist,library,should,yes,yes,Modal to add new named playlist to sidebar
+Keyboard shortcuts for playback,accessibility,should,yes,yes,Space to play/pause J/L to skip M to mute
+Web Audio API visualizer equalizer bars,player,should,yes,yes,Bouncing audio visualizer on active playing track
+Sound Equalizer presets modal,player,should,yes,yes,Bass boost vocal electronic and flat presets
+Responsive mobile layout with bottom navigation,responsive,should,yes,yes,Adapts seamlessly down to 390px mobile view
+Toast notification system,feedback,could,yes,yes,Toast on add to queue like track copy link
+Full-screen lyrics immersive mode,lyrics,could,yes,yes,Expands lyrics to full screen ambient backdrop
+Dark and OLED mode ambient glow,theme,could,yes,yes,Subtle glow matching playing song art
+Partner subscription checkout flow,billing,could,yes,skip,Third party payment gateway out of scope for clean room web player
